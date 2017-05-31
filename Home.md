@@ -107,7 +107,7 @@ Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Ass
 #define GiveMoney(amount) "SMOV 0x3 amount; _GIVEITEMTOMAIN 0x0"
 #endif
 ```
-##離脱地点ポインタ設定
+## 離脱地点ポインタ設定
 パスは"Event Assembler\EA Standard Library\Escape Point.txt"
 
 ![](http://i.imgur.com/J5Qg1xQ.png)
