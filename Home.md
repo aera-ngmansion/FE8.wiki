@@ -4,59 +4,59 @@
 ### 成長ボーナス/GrowthBonus
 ドーピングアイテムを持っている間は成長率が上がります
 
-###上限突破パッチ/break_save
+### 上限突破パッチ/break_save
 習得可能武器が4種以下になる代わりにステータス上限が突破できます
 
-###Lループ/toggle_L
+### Lループ/toggle_L
 敵にカーソルを合わせてLを押すと、敵を順繰りする
 
-###戦闘曲変更/battle_changer
+### 戦闘曲変更/battle_changer
 章によって戦闘曲を変えることが出来ます
 
-###サウンドプレイヤー拡張/sound_break
+### サウンドプレイヤー拡張/sound_break
 サウンドルームのランダム再生を最大127から最大255曲に増やします
 
-###魔力分離パッチ/maryoku
+### 魔力分離パッチ/maryoku
 ステータスに魔力を加えます
 
-###変身アニメ追加/TransformEA
+### 変身アニメ追加/TransformEA
 マムクートの変身アニメ等、ちょっと動きのあるアニメを作れます
 
-###イベント宝箱復活/TrapTreasure
+### イベント宝箱復活/TrapTreasure
 開けるとイベントが発生する宝箱を作れます
 
-###指揮官AI修正/LeaderAIFix
+### 指揮官AI修正/LeaderAIFix
 自分の指揮官以外が倒されても突撃AIに変わってしまうバグを修正
 
-###スーパーストーカー/SS
+### スーパーストーカー/SS
 指揮官に追従するAIを追加します
 
-###会話リスト表示/TalkList
+### 会話リスト表示/TalkList
 蒼炎の軌跡風、会話があるユニットを確認出来る機能です
 
-###呼魔パッチ/koma
+### 呼魔パッチ/koma
 4ターンおきに召喚+レベルで呼び出す魔物変更
 
-###Lボタンでアニメオンオフ切り換え/AnimationSettingSwitch
+### Lボタンでアニメオンオフ切り換え/AnimationSettingSwitch
 蒼炎以降にある機能です
 
-###ソート修正/SortFix
+### ソート修正/SortFix
 「部隊」でレベル順にソートした際の機能を修正
 
-###捕獲パッチ/hokaku
+### 捕獲パッチ/hokaku
 トラキアの捕獲みたいな感じのを実現します
 
-###章表記拡張パッチ/gaidengaiden
+### 章表記拡張パッチ/gaidengaiden
 章表記に関する部分を書き換えやすくします
 
-###指南パッチ/shinan
+### 指南パッチ/shinan
 FWDS2の作戦会議室風なものを作れます
 
 
 # EventAssemblerの使い方
 [ダウンロードする](http://feuniverse.us/t/event-assembler/1749)
 
-##パッチを当てる
+## パッチを当てる
 ![Demo](http://i.imgur.com/DSwzAjZ.png)
 
 上に"txt"下に"改造したいロム"をいれ、「Assemble」で終了。
@@ -71,13 +71,13 @@ Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Ass
     ##Offset to point to.
       Offset, 0, 4, -pointer:unknown
 
-##データテーブルの変更
+## データテーブルの変更
 同じように。パスは"Event Assembler\EA Standard Library\Chapter Structure Helpers.txt"
 
 ![](http://i.imgur.com/xtaI1w6.png)  
     0x907BC8  
 
-##頻出イベント指定
+## 頻出イベント指定
 2カ所あります。パスは"Event Assembler\EA Standard Library\Main Code Helpers.txt"
 
 ![](http://i.imgur.com/iMgGkSP.png)
@@ -126,7 +126,7 @@ Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Ass
 #endif
 ```
 
-##会話用マクロ設定
+## 会話用マクロ設定
 パスは"Event Assembler\EA Standard Library\Convo Helpers.txt"
 
 ![](http://i.imgur.com/5yDcqjG.png)
@@ -144,7 +144,7 @@ Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Ass
 #endif
 ```
 
-##ASM会話設定
+## ASM会話設定
 パスは"Event Assembler\Language Raws\Main codes\Character based events.txt"
 ```
 CHARASM, 0x4, 16, -game:FE8:FE7 -indexMode:8 -priority:main
@@ -160,7 +160,7 @@ CHARASM, 0, 4, -priority:main -language:FE8:FE7 -end -indexMode:8 -noDisassembly
 	0, 0, 4, -fixed
 ```
 
-##ASM常時条件設定
+## ASM常時条件設定
 パスは"Event Assembler\Language Raws\Main codes\Others.txt"
 ```
 ##Event that only happens if the ASM routine returns true.
