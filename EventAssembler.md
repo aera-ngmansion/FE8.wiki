@@ -7,7 +7,8 @@
 上に"txt"下に"改造したいロム"をいれ、「Assemble」で終了。
 
 # Event Assemblerの更新
-Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Assembler\Language Raws\Pointer.txt”。
+Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Assembler\Language Raws\Pointer.txt”。  
+（バージョンによっては既に追加済みになっています）
 
 ![Demo](http://i.imgur.com/dvMrOHk.png)
 
