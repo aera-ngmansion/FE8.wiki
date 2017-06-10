@@ -41,7 +41,7 @@ Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Ass
 #define Seize(eventID,offset,X,Y) 		"LOCA eventID offset [X,Y] 0x11"
 #endif
 ```
-
+memo:何故か村破壊と村訪問が同じフラグという仕様であるため、改善。  
 ![](http://i.imgur.com/a1whGSX.png)  
 
 ```
@@ -105,7 +105,7 @@ CHARASM, 0x4, 16, -game:FE8:FE7 -indexMode:8 -priority:main
 CHARASM, 0, 4, -priority:main -language:FE8:FE7 -end -indexMode:8 -noDisassembly
 	0, 0, 4, -fixed
 ```
-
+memo:聖魔でも使えるのに烈火しか設定されていないので追加  
 ## ASM常時条件設定
 パスは"Event Assembler\Language Raws\Main codes\Others.txt"
 ```
@@ -121,3 +121,4 @@ ASME, 0xE, 12, -game:FE8:FE7 -priority:main -indexMode:8
 ##Thumb routines must also have 1 added to their offset.
 	ASM Pointer, 8, 4, -pointer
 ```
+memo:聖魔でも使えるのに烈火しか設定されていないので追加  
