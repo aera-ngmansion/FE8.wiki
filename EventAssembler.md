@@ -33,7 +33,6 @@ EAは全部北米版用のアドレスがセットされているので、日本
 #define Seize(eventID,offset,X,Y) 		"LOCA eventID offset [X,Y] 0x11"
 #endif
 ```
-memo:何故か村破壊と村訪問が同じフラグという仕様であるため、改善。  
 ![](http://i.imgur.com/a1whGSX.png)  
 
 ```
@@ -43,6 +42,7 @@ memo:何故か村破壊と村訪問が同じフラグという仕様であるた
 #define HouseEvent(textID,background) "MUSI; SMOV 2 background; SMOV 3 textID; CALL $A60448; MUNO; EVBIT_T 0x7; ENDA"
 #define ConvoEvent(textID) "MUSI; TEXTSTART; TEXTSHOW textID; TEXTEND; REMA; MUNO; EVBIT_T 0x7; ENDA"
 #define GiveMoney(amount) "SMOV 0x3 amount; _GIVEITEMTOMAIN 0x0"
+#define NoFade "EVBIT_T 0x7"
 #endif
 ```
 ## 離脱地点ポインタ設定
