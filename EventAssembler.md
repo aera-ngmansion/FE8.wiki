@@ -6,16 +6,8 @@
 
 上に"event"下に"改造したいロム"をいれ、「Assemble」で終了。
 
-# Event Assemblerの更新
-Event Assembler内の”Pointer.txt”に追記をする。パスは”Event Assembler\Language Raws\Pointer.txt”。  
-（バージョンによっては既に追加済みになっています）
-
-![Demo](http://i.imgur.com/dvMrOHk.png)
-
-    ##Makes a GBA pointer pointing to offset without requiring word alignment.
-    POIN2, 0, 4, -game:FE6:FE7:FE8 -repeatable -priority:pointer -indexMode:8 -offsetMod:1
-    ##Offset to point to.
-      Offset, 0, 4, -pointer:unknown
+#日本語版用の記述に変更
+EAは全部北米版用のアドレスがセットされているので、日本版に変更します。(ここで紹介しているのは一部だけです)
 
 ## データテーブルの変更
 同じように。パスは"Event Assembler\EA Standard Library\Chapter Structure Helpers.txt"
